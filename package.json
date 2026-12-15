@@ -1,0 +1,18 @@
+{
+  "name": "ytm-crossfade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smooth overlapping crossfade for YouTube Music (Firefox / Zen)",
+  "scripts": {
+    "test": "node --test test/crossfade.test.js",
+    "lint": "web-ext lint --source-dir .",
+    "build": "web-ext build --overwrite-dest --ignore-files test package.json package-lock.json HANDOFF.md AMO_SUBMISSION.md node_modules web-ext-artifacts sign.js sign.cmd",
+    "sign": "web-ext sign --channel=unlisted --ignore-files test package.json package-lock.json HANDOFF.md AMO_SUBMISSION.md node_modules web-ext-artifacts sign.js sign.cmd",
+    "sign:listed": "web-ext sign --channel=listed --ignore-files test package.json package-lock.json HANDOFF.md AMO_SUBMISSION.md node_modules web-ext-artifacts sign.js sign.cmd"
+  },
+  "devDependencies": {
+    "@sinonjs/fake-timers": "^15.5.0",
+    "jsdom": "^31.3.0",
+    "web-ext": "^10.10.0"
+  }
+}

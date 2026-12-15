@@ -1,0 +1,18 @@
+:root { color-scheme: dark; }
+body { margin: 0; padding: 14px 16px 12px; width: 280px; font: 13px/1.4 system-ui, sans-serif;
+       background: #1c1c1e; color: #f5f5f7; }
+h1 { font-size: 15px; margin: 0 0 10px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 0;
+       border-top: 1px solid #2c2c2e; }
+.row.col { flex-direction: column; align-items: stretch; gap: 4px; }
+.split { display: flex; justify-content: space-between; }
+input[type=range] { width: 100%; accent-color: #ff4e45; }
+.ticks { display: flex; justify-content: space-between; color: #8e8e93; font-size: 11px; }
+select { background: #2c2c2e; color: inherit; border: 1px solid #3a3a3c; border-radius: 6px; padding: 3px 6px; }
+.perm { margin-top: 8px; padding: 8px; border-radius: 6px; background: #2c2c2e; font-size: 12px; }
+.perm p { margin: 0 0 6px; }
+.perm button { width: 100%; padding: 6px 8px; border: 0; border-radius: 6px; background: #ff4e45; color: #fff; font-weight: 600; cursor: pointer; }
+.status { margin: 8px 0 0; padding-top: 8px; border-top: 1px solid #2c2c2e; color: #8e8e93; font-size: 12px; white-space: pre-line; }
+.copy-btn { margin-top: 8px; width: 100%; padding: 6px 8px; border: 1px solid #3a3a3c; border-radius: 6px;
+            background: #2c2c2e; color: #f5f5f7; font-size: 12px; cursor: pointer; }
+.copy-btn:hover { background: #3a3a3c; }

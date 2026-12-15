@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Music Crossfade</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Crossfade</h1>
+
+  <label class="row">
+    <span>Enable crossfade</span>
+    <input type="checkbox" id="enabled">
+  </label>
+
+  <div class="row col">
+    <div class="split"><span>Length</span><output id="secondsOut">6 s</output></div>
+    <input type="range" id="seconds" min="0" max="12" step="1" aria-label="Crossfade length in seconds">
+    <div class="ticks"><span>0 s</span><span>12 s</span></div>
+  </div>
+
+  <label class="row">
+    <span>Mode</span>
+    <select id="mode">
+      <option value="blend">Blend (tracks overlap)</option>
+      <option value="dip">Fade through (no overlap)</option>
+    </select>
+  </label>
+
+  <label class="row">
+    <span>Curve</span>
+    <select id="curve">
+      <option value="equal-power">Equal power</option>
+      <option value="linear">Linear</option>
+    </select>
+  </label>
+
+  <label class="row">
+    <span>Debug logging</span>
+    <input type="checkbox" id="debug">
+  </label>
+
+  <div id="permBox" class="perm" hidden>
+    <p>Site access for <code>music.youtube.com</code> is off.</p>
+    <button type="button" id="grantPerm">Allow on music.youtube.com</button>
+  </div>
+
+  <p id="status" class="status">Open music.youtube.com to see live status.</p>
+  <button type="button" id="copyLog" class="copy-btn">Copy debug log</button>
+  <script src="popup.js"></script>
+</body>
+</html>
